@@ -18,7 +18,9 @@ Base WAD: Wii Shop Channel
 - Tested on Dolphin (emuNAND) and on an real Wii
 - It reads only SD card
 - The "Open Shop Channel" title doesen't appear in banner (still fixing)
-- The background (from banner) have a little problem (still fixing)
+
+Some fixed problems:
+- The outlines on the "open" channels in the background (FIXED - 18.08.2021)
 
 Paths to app:
 + SD:\apps\homebrew_browser\boot.dol
@@ -53,3 +55,4 @@ Base WAD: Static WAD
 Path to app for forwarder without DOL included:
 
 + SD:\apps\PowerCheck\boot.dol
+***
