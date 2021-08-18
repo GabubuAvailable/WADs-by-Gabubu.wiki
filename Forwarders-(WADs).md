@@ -51,4 +51,5 @@ Base WAD: Static WAD
 2) Forwarder without DOL included
 
 Path to app for forwarder without DOL included:
+
 SD:\apps\PowerCheck\boot.dol
