@@ -49,3 +49,6 @@ Base WAD: Static WAD
 - There are 2 versions:
 1) Forwarder with DOL included
 2) Forwarder without DOL included
+
+Path to app for forwarder without DOL included:
+SD:\apps\PowerCheck\boot.dol
