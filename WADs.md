@@ -1,4 +1,6 @@
-#### Offline Network Enabler - [Preview](https://youtu.be/laUipIQlo3A)
+#### Offline Network Enabler
+[Preview](https://youtu.be/laUipIQlo3A) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Offline.Network.Enabler.-.OFNE.wad)
+
 Base WAD: USB Loader GX forwarder
 
 - Tested on Dolphin (emuNAND) and on an real Wii
@@ -8,7 +10,9 @@ Base WAD: USB Loader GX forwarder
 Paths to app:
 + SD:\apps\net_enabler\boot.dol
 -----------------------------------------------------------------------
-#### Open Shop Channel -  [Preview](https://youtu.be/4htPkUL4sm4)
+#### Open Shop Channel
+[Preview](https://youtu.be/4htPkUL4sm4) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Open.Shop.Channel.-.OSCW.wad)
+
 Base WAD: Wii Shop Channel
 
 - Tested on Dolphin (emuNAND) and on an real Wii
@@ -19,13 +23,17 @@ Base WAD: Wii Shop Channel
 Paths to app:
 + SD:\apps\homebrew_browser\boot.dol
 -----------------------------------------------------------------------
-#### Yet Another BlueDump Mod - [Preview](https://youtu.be/wORBGegKN3M)
+#### Yet Another BlueDump Mod
+[Preview](https://youtu.be/wORBGegKN3M) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Yet.Another.BlueDump.Mod.+.DOL.-.YABD.wad)
+
 Base WAD: WarioWare D.I.Y. Showcase
 
 - Tested on Dolphin (emuNAND) and on an real Wii
 - This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
 -----------------------------------------------------------------------
-#### Eject DVD - [Preview](https://youtu.be/VAr4JWt7cHc)
+#### Eject DVD
+[Preview](https://youtu.be/VAr4JWt7cHc) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Eject.DVD.+.DOL.-.EDVD.wad)
+
 Base WAD: BootMii Launcher
 
 - Tested on Dolphin (emuNAND) and on an real Wii
