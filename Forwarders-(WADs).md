@@ -39,3 +39,13 @@ Base WAD: BootMii Launcher
 - Tested on Dolphin (emuNAND) and on an real Wii
 - Multilingual (in Korean, the text doesen't appear)
 - This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
+-----------------------------------------------------------------------
+#### PowerCheck
+[Preview](https://youtu.be/uORTqnMaBEs) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/PowerCheck.-.PWCH.with.DOL.and.without.DOL.zip)
+
+Base WAD: Static WAD
+
+- Tested on Dolphin (emuNAND) and on an real Wii
+- There are 2 versions:
+1) Forwarder with DOL included
+2) Forwarder without DOL included
