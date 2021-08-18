@@ -11,7 +11,7 @@ Paths to app:
 + SD:\apps\net_enabler\boot.dol
 -----------------------------------------------------------------------
 #### Open Shop Channel
-[Preview](https://youtu.be/4htPkUL4sm4) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Open.Shop.Channel.-.OSCW.wad)
+[Preview](https://youtu.be/4htPkUL4sm4) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Open.Shop.Channel.-.OSCW.with.BG.fixed.wad)
 
 Base WAD: Wii Shop Channel
 
