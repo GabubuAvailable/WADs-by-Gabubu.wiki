@@ -1,4 +1,4 @@
-#### Offline Network Enabler
+# Offline Network Enabler
 [Preview](https://youtu.be/laUipIQlo3A)
 
 Base WAD: USB Loader GX forwarder
@@ -13,7 +13,7 @@ Problems found:
 Paths to app:
 + SD:\apps\net_enabler\boot.dol
 -----------------------------------------------------------------------
-#### Open Shop Channel
+# Open Shop Channel
 [Preview](https://youtu.be/4htPkUL4sm4)
 
 Base WAD: Wii Shop Channel
@@ -32,7 +32,7 @@ Some fixed problems:
 Paths to app:
 + SD:\apps\homebrew_browser\boot.dol
 -----------------------------------------------------------------------
-#### Yet Another BlueDump Mod
+# Yet Another BlueDump Mod
 [Preview](https://youtu.be/wORBGegKN3M)
 
 Base WAD: WarioWare D.I.Y. Showcase
@@ -44,7 +44,7 @@ Problems found:
 - Wii = 0
 - vWii = 0
 -----------------------------------------------------------------------
-#### Eject DVD
+# Eject DVD
 [Preview](https://youtu.be/VAr4JWt7cHc)
 
 Base WAD: BootMii Launcher
@@ -58,7 +58,7 @@ Problems found:
 - vWii = 1
 1) When you open the forwarder, you will get the Stack Dump error but it did eject the disc
 -----------------------------------------------------------------------
-#### PowerCheck
+# PowerCheck
 [Preview](https://youtu.be/uORTqnMaBEs)
 
 Base WAD: Static WAD
