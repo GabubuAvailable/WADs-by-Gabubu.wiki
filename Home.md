@@ -12,3 +12,5 @@ Hope these are helpful to whatever you need! :D
 - ⚠️ Those forwarder WAD's will be tested on Dolphin (emuNAND) and on an real Wii before uploading them. But there is a very small chance that the WADs may corrupt the system! So, is your responsibility when you want to install an WAD.
 
 - ⚠️ And if you paid for those WADs, you just got scammed. Those forwarders are free and anybody can use it.
+
+- ⚠️ It's also recommended to go [in this page.](https://github.com/GabubuAvailable/WADs-by-Gabubu/wiki/Forwarders-(WADs)) Here you can see if there problems on forwarder for vWii or Wii
