@@ -9,7 +9,7 @@ Hope these are helpful to whatever you need! :D
 # READ THIS BEFORE INSTALLING AN WAD!!
 - ⚠️ If you want to install a forwarder for your Wii, make sure that you have a brick protection first (BootMii as boot2 and Priiloader).
 
-- ⚠️ Those forwarder WAD's will be tested on Dolphin (emuNAND) and on an real Wii before uploading them. But there is a very small chance that the WADs may corrupt the system! So, is your responsibility when you want to install an WAD.
+- ⚠️ Those forwarder WAD's will be tested on **Dolphin (emuNAND)** and on an **real Wii** before uploading them. But there is a very small chance that the WADs may corrupt the system! So, is your responsibility when you want to install an WAD.
 
 - ⚠️ Forwarders for vWii are not tested by me. That's because I don't have a Wii U.
 
