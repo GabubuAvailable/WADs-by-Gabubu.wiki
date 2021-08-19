@@ -1,9 +1,9 @@
 #### Offline Network Enabler
-[Preview](https://youtu.be/laUipIQlo3A) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Offline.Network.Enabler.-.OFNE.wad)
+[Preview](https://youtu.be/laUipIQlo3A)
 
 Base WAD: USB Loader GX forwarder
 
-- Tested on Dolphin (emuNAND) and on an real Wii
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
 - Not tested on vWii (Wii mode on Wii U) because I don't have an Wii U
 - It reads only SD card.
 
@@ -11,11 +11,11 @@ Paths to app:
 + SD:\apps\net_enabler\boot.dol
 -----------------------------------------------------------------------
 #### Open Shop Channel
-[Preview](https://youtu.be/4htPkUL4sm4) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Open.Shop.Channel.-.OSCW.with.BG.fixed.wad)
+[Preview](https://youtu.be/4htPkUL4sm4)
 
 Base WAD: Wii Shop Channel
 
-- Tested on Dolphin (emuNAND) and on an real Wii
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
 - It reads only SD card
 - The "Open Shop Channel" title doesen't appear in banner (still fixing)
 
@@ -26,28 +26,29 @@ Paths to app:
 + SD:\apps\homebrew_browser\boot.dol
 -----------------------------------------------------------------------
 #### Yet Another BlueDump Mod
-[Preview](https://youtu.be/wORBGegKN3M) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Yet.Another.BlueDump.Mod.+.DOL.-.YABD.wad)
+[Preview](https://youtu.be/wORBGegKN3M)
 
 Base WAD: WarioWare D.I.Y. Showcase
 
-- Tested on Dolphin (emuNAND) and on an real Wii
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
 - This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
 -----------------------------------------------------------------------
 #### Eject DVD
-[Preview](https://youtu.be/VAr4JWt7cHc) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/Eject.DVD.+.DOL.-.EDVD.wad)
+[Preview](https://youtu.be/VAr4JWt7cHc)
 
 Base WAD: BootMii Launcher
 
-- Tested on Dolphin (emuNAND) and on an real Wii
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
 - Multilingual (in Korean, the text doesen't appear)
 - This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
+- On vWii, after you open the forwarder, you will get the Stack Dump error but it did eject the disc
 -----------------------------------------------------------------------
 #### PowerCheck
-[Preview](https://youtu.be/uORTqnMaBEs) or [Download](https://github.com/GabubuAvailable/WADs-by-Gabubu/releases/download/v1/PowerCheck.-.PWCH.with.DOL.and.without.DOL.zip)
+[Preview](https://youtu.be/uORTqnMaBEs)
 
 Base WAD: Static WAD
 
-- Tested on Dolphin (emuNAND) and on an real Wii
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
 - There are 2 versions:
 1) Forwarder with DOL included
 2) Forwarder without DOL included
