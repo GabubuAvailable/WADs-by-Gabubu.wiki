@@ -3,7 +3,7 @@
 
 Base WAD: USB Loader GX forwarder
 
-- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
 - It reads only SD card.
 
 Problems found:
@@ -18,7 +18,7 @@ Paths to app:
 
 Base WAD: Wii Shop Channel
 
-- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
 - It reads only SD card
 - The "Open Shop Channel" title doesen't appear in banner (still fixing)
 
@@ -37,7 +37,7 @@ Paths to app:
 
 Base WAD: WarioWare D.I.Y. Showcase
 
-- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
 - This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
 
 Problems found:
@@ -49,7 +49,7 @@ Problems found:
 
 Base WAD: BootMii Launcher
 
-- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
 - Multilingual (in Korean, the text doesen't appear)
 - This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
 
@@ -63,7 +63,7 @@ Problems found:
 
 Base WAD: Static WAD
 
-- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
+- Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
 - There are 2 versions:
 1) Forwarder with DOL included
 2) Forwarder without DOL included
