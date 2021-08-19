@@ -4,8 +4,11 @@
 Base WAD: USB Loader GX forwarder
 
 - Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
-- Not tested on vWii (Wii mode on Wii U) because I don't have an Wii U
 - It reads only SD card.
+
+Problems found:
+- Wii = 0
+- vWii = 0
 
 Paths to app:
 + SD:\apps\net_enabler\boot.dol
@@ -18,6 +21,10 @@ Base WAD: Wii Shop Channel
 - Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
 - It reads only SD card
 - The "Open Shop Channel" title doesen't appear in banner (still fixing)
+
+Problems found:
+- Wii = 0
+- vWii = 0
 
 Some fixed problems:
 - The outlines on the "open" channels in the background (FIXED - 18.08.2021)
@@ -32,6 +39,10 @@ Base WAD: WarioWare D.I.Y. Showcase
 
 - Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
 - This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
+
+Problems found:
+- Wii = 0
+- vWii = 0
 -----------------------------------------------------------------------
 #### Eject DVD
 [Preview](https://youtu.be/VAr4JWt7cHc)
@@ -41,7 +52,11 @@ Base WAD: BootMii Launcher
 - Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias#5438)
 - Multilingual (in Korean, the text doesen't appear)
 - This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
-- On vWii, after you open the forwarder, you will get the Stack Dump error but it did eject the disc
+
+Problems found:
+- Wii = 0
+- vWii = 1
+1) When you open the forwarder, you will get the Stack Dump error but it did eject the disc
 -----------------------------------------------------------------------
 #### PowerCheck
 [Preview](https://youtu.be/uORTqnMaBEs)
@@ -52,6 +67,10 @@ Base WAD: Static WAD
 - There are 2 versions:
 1) Forwarder with DOL included
 2) Forwarder without DOL included
+
+Problems found:
+- Wii = 0
+- vWii = 0
 
 Path to app for forwarder without DOL included:
 
