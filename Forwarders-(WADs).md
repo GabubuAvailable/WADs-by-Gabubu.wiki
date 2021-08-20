@@ -13,9 +13,6 @@
 - Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
 - It reads only SD card
 
-**Problems:**
-1) The "Open Shop Channel" title doesn't appear in banner (still fixing)
-
 **Fixed problems:**
 1) The outlines on the "open" channels in the background (FIXED - 18.08.2021)
 2) The "Open Shop Channel" title doesen't appear in banner (FIXED - 19.08.2021)
