@@ -14,7 +14,7 @@
 - It reads only SD card
 
 **Problems:**
-1) The "Open Shop Channel" title doesen't appear in banner (still fixing)
+1) The "Open Shop Channel" title doesn't appear in banner (still fixing)
 
 **Fixed problems:**
 1) The outlines on the "open" channels in the background (FIXED - 18.08.2021)
