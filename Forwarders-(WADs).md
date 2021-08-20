@@ -18,6 +18,7 @@
 
 **Fixed problems:**
 1) The outlines on the "open" channels in the background (FIXED - 18.08.2021)
+2) The "Open Shop Channel" title doesen't appear in banner (FIXED - 19.08.2021)
 
 **Paths to app:**
 + SD:\apps\homebrew_browser\boot.dol
