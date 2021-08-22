@@ -48,7 +48,7 @@
 + SD:\apps\PowerCheck\boot.dol
 -----------------------------------------------------------------------
 ## YAWMM (Yet Another Wad Manager Mod)
-[Preview]()
+[Preview](https://youtu.be/cVfPw8AhPxI)
 - Layout and Animation created by me.
 - Tested on Dolphin (emuNAND) and on an real Wii
 
