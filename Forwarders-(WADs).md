@@ -46,4 +46,11 @@
 
 **Path to app for forwarder without DOL included:**
 + SD:\apps\PowerCheck\boot.dol
+-----------------------------------------------------------------------
+# YAWMM (Yet Another Wad Manager Mod)
+[Preview]()
+- Layout and Animation created by me.
+- Tested on Dolphin (emuNAND) and on an real Wii
 
+**Paths to app:**
++ SD:\apps\some-yawmm-mod\boot.dol
