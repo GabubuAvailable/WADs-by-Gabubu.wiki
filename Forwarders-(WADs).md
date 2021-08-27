@@ -8,7 +8,7 @@
 + SD:\apps\net_enabler\boot.dol
 -----------------------------------------------------------------------
 ## Open Shop Channel
-[Preview](https://youtu.be/xl01LH_peo8)
+[Preview](https://youtu.be/fuQew8tekU0)
 - **Base WAD**: Wii Shop Channel
 - Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
 - It reads only SD card
