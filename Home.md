@@ -6,6 +6,10 @@ In this repository, I will upload forwarders for The Homebrew Channel apps made 
 
 Hope these are helpful to whatever you need! :D
 
+#P.S.
+If you came here from [this video](https://youtu.be/xTl8jrDmzBc), then congrats! :D
+You won a Cookie :)
+
 # READ THIS BEFORE INSTALLING AN WAD!!
 - ⚠️ If you want to install a forwarder for your Wii, make sure that you have a brick protection first (BootMii as boot2 and Priiloader). (APLIES ONLY FOR WII)
 
