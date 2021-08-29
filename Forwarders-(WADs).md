@@ -57,3 +57,17 @@
 
 **Paths to app:**
 + SD:\apps\some-yawmm-mod\boot.dol
+-----------------------------------------------------------------------
+## ftpii
+[Preview](https://www.youtube.com/watch?v=6PZ6T851e6o)
+
++ Layout and Animation for icon and banner are created by me.
++ Tested on Dolphin (emuNAND) and on an real Wii
++ This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
+
+NOTE: If your device it's not showing on your FTP Client, try this:
+Step 1: After the ftpii it's fully loaded, press the B button.
+Step 2: Choose what device you want to remount using the DPAD from your Wii Remote.
+Step 3: Disconnect the device and then connect it.
+Step 4: Press B button or wait 30 sec and the app will try to mount the device.
+Step 5: Refresh your FTP client and you're good to go. :D
