@@ -64,6 +64,7 @@
 + Layout and Animation for icon and banner are created by me.
 + Tested on Dolphin (emuNAND) and on an real Wii
 + This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
++ + Thanks to [PantsYT](https://www.youtube.com/channel/UCGuDgXZJ__u-UA5nmm4pUfg) for choosing the BGM
 
 NOTE: If your device it's not showing on your FTP Client, try this:
 
