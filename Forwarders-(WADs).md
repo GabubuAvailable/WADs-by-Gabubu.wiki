@@ -77,3 +77,14 @@ Step 3: Disconnect the device and then connect it.
 Step 4: Press B button or wait 30 sec and the app will try to mount the device.
 
 Step 5: Refresh your FTP client and you're good to go. :D
+-----------------------------------------------------------------------
+## BounceWii
+[Preview](https://youtu.be/nS2nHiCRaj8)
+- Layout and Animation created by me.
+- Tested on Dolphin (emuNAND) and on an real Wii
+
+**Paths to app:**
++ SD:\apps\BounceWii\boot.dol
++ SD:\wiiu\apps\BounceWii\boot.dol (added this path for vWii)
++ USB:\apps\BounceWii\boot.dol
++ USB:\wiiu\apps\BounceWii\boot.dol (added this path for vWii)
