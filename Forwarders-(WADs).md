@@ -76,7 +76,8 @@ Step 3: Disconnect the device and then connect it.
 
 Step 4: Press B button or wait 30 sec and the app will try to mount the device.
 
-Step 5: Refresh your FTP client and you're good to go. :D
+Step 5: Refresh your FTP client and you're good to go. :D 
+
 -----------------------------------------------------------------------
 ## BounceWii
 [Preview](https://youtu.be/nS2nHiCRaj8)
