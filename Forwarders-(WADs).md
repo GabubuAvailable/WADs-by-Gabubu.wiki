@@ -82,7 +82,7 @@ Step 5: Refresh your FTP client and you're good to go. :D
 ## BounceWii
 [Preview](https://youtu.be/nS2nHiCRaj8)
 - Layout and Animation created by me.
-- Tested on Dolphin (emuNAND) and on an real Wii
+- Tested on Dolphin (emuNAND), on an real Wii and on a vWii (Thanks to CraterBenz)
 
 **Paths to app:**
 + SD:\apps\BounceWii\boot.dol
