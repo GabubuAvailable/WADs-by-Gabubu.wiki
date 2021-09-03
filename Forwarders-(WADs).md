@@ -89,3 +89,15 @@ Step 5: Refresh your FTP client and you're good to go. :D
 + SD:\wiiu\apps\BounceWii\boot.dol (added this path for vWii)
 + USB:\apps\BounceWii\boot.dol
 + USB:\wiiu\apps\BounceWii\boot.dol (added this path for vWii)
+
+-----------------------------------------------------------------------
+## Not64
+[Preview](https://youtu.be/Raqvw5RtV2s)
+- Base WAD: FCE Ultra GX forwarder
+- Tested on Dolphin (emuNAND) and on an real Wii
+
+**Paths to app:**
++ SD:\apps\not64\boot.dol
++ SD:\wiiu\apps\not64\boot.dol (added this path for vWii)
++ USB:\apps\not64\boot.dol
++ USB:\wiiu\apps\not64\boot.dol (added this path for vWii)
