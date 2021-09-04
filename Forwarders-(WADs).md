@@ -101,3 +101,15 @@ Step 5: Refresh your FTP client and you're good to go. :D
 + SD:\wiiu\apps\not64\boot.dol (added this path for vWii)
 + USB:\apps\not64\boot.dol
 + USB:\wiiu\apps\not64\boot.dol (added this path for vWii)
+
+-----------------------------------------------------------------------
+## Wii Mod Lite
+[Preview](https://youtu.be/ZgbYfXBRSQM)
+- Animation and layout for icon and banner created by me
+- Animation concept for icon and banner made by jornmann
+- The same .dol like the original one
+- Tested on Dolphin (emuNAND), on an real Wii and on a vWii (Thanks to Tobias)
+
+**Paths to app:**
++ SD:\apps\WiiModLite\boot.dol
++ USB:\apps\WiiModLite\boot.dol
