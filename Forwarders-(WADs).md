@@ -118,3 +118,10 @@ Step 5: Refresh your FTP client and you're good to go. :D
 **Paths to app:**
 + SD:\apps\WiiModLite\boot.dol
 + USB:\apps\WiiModLite\boot.dol
+
+-----------------------------------------------------------------------
+## WiiLink24 SPD
+[Preview](https://youtu.be/dgfnxc1tDn0)
+- Animation and layout for icon and banner created by me
++ Tested on Dolphin (emuNAND) and on an real Wii
++ It comes with the same .dol file like it is in the original WiiLink24 SPD hidden channel
