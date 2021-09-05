@@ -8,20 +8,25 @@
 + SD:\apps\net_enabler\boot.dol
 -----------------------------------------------------------------------
 ## Open Shop Channel
-[Preview](https://youtu.be/fuQew8tekU0)
+[Preview](https://youtu.be/3XqO_yGEEQw)
 - **Base WAD**: Wii Shop Channel
 - Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
-- It reads only SD card
 
 **Updates:**
 + New icon for this forwarder (27.08.2021)
++ The icon it's improved (05.09.2021)
++ USB support added (05.09.2021)
 
 **Fixed problems:**
 1) The outlines on the "open" channels in the background (FIXED - 18.08.2021)
 2) The "Open Shop Channel" title doesen't appear in banner (FIXED - 19.08.2021)
+3) Bug when you load the Beta OSC (FIXED - 05.09.2021)
 
 **Paths to app:**
-+ SD:\apps\homebrew_browser\boot.dol
++ SD and USB:/apps/homebrew_browser/boot.dol
++ SD and USB:/apps/homebrew_browser/boot.elf
++ SD and USB:/wiiu/apps/homebrew_browser/boot.dol
++ SD and USB:/wiiu/apps/homebrew_browser/boot.elf
 -----------------------------------------------------------------------
 ## Yet Another BlueDump Mod
 [Preview](https://youtu.be/wORBGegKN3M)
