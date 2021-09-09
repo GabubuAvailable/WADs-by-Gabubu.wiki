@@ -125,3 +125,9 @@ Step 5: Refresh your FTP client and you're good to go. :D
 - Animation and layout for icon and banner created by me
 + Tested on Dolphin (emuNAND) and on an real Wii
 + It comes with the same .dol file like it is in the original WiiLink24 SPD hidden channel
+
+-----------------------------------------------------------------------
+## SuperTux Wii Edition
+[Preview](https://youtu.be/DK9zKLU0VSw)
+- Animation and layout for icon and banner created by me
++ Tested on Dolphin (emuNAND) and on an real Wii
