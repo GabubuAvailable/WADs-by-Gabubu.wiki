@@ -131,3 +131,7 @@ Step 5: Refresh your FTP client and you're good to go. :D
 [Preview](https://youtu.be/DK9zKLU0VSw)
 - Animation and layout for icon and banner created by me
 + Tested on Dolphin (emuNAND) and on an real Wii
+
+**Paths to app:**
++ SD and USB:\apps\supertux\boot.dol
++ SD and USB:\wiiu\apps\supertux\boot.dol
