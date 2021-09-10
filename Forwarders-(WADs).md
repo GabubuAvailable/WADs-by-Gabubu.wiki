@@ -123,15 +123,27 @@ Step 5: Refresh your FTP client and you're good to go. :D
 ## WiiLink24 SPD
 [Preview](https://youtu.be/dgfnxc1tDn0)
 - Animation and layout for icon and banner created by me
-+ Tested on Dolphin (emuNAND) and on an real Wii
-+ It comes with the same .dol file like it is in the original WiiLink24 SPD hidden channel
+- Tested on Dolphin (emuNAND) and on an real Wii
+- It comes with the same .dol file like it is in the original WiiLink24 SPD hidden channel
 
 -----------------------------------------------------------------------
 ## SuperTux Wii Edition
 [Preview](https://youtu.be/DK9zKLU0VSw)
 - Animation and layout for icon and banner created by me
-+ Tested on Dolphin (emuNAND) and on an real Wii
+- Tested on Dolphin (emuNAND) and on an real Wii
 
 **Paths to app:**
 + SD and USB:\apps\supertux\boot.dol
 + SD and USB:\wiiu\apps\supertux\boot.dol
+
+-----------------------------------------------------------------------
+## Nintendont
+[Preview](https://youtu.be/tNe6uAM5cQE)
+NOTE: IF YOU HAVE THE ORIGINAL NINTENDONT FORWARDER, UNINSTALL IT FIRST AND THEN INSTALL THIS WAD. JUST TO NOT GET AN ERROR!
+- Tested on Dolphin (emuNAND) and on an real Wii
+- Icon and Banner animation concept made by jornmann AKA [PantsYT](https://www.youtube.com/channel/UCGuDgXZJ__u-UA5nmm4pUfg).
+- Icon and Banner created by me.
+- Same .dol file and same Title ID it is on the original forwarder.
+
+**Paths to app:**
++ SD and USB:\apps\Nintendont\boot.dol
