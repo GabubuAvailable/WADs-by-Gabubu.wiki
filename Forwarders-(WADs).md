@@ -145,5 +145,8 @@ NOTE: IF YOU HAVE THE ORIGINAL NINTENDONT FORWARDER, UNINSTALL IT FIRST AND THEN
 - Icon and Banner created by me.
 - Same .dol file and same Title ID it is on the original forwarder.
 
+ISSUES FOUND!:
+1: "I was able to install nintendont aswell but it freezed my wii u..." (Message from Tobias)
+
 **Paths to app:**
 + SD and USB:\apps\Nintendont\boot.dol
