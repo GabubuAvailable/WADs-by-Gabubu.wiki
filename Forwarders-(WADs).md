@@ -150,3 +150,11 @@ ISSUES FOUND!:
 
 **Paths to app:**
 + SD and USB:\apps\Nintendont\boot.dol
+
+-----------------------------------------------------------------------
+## The RickRoll Channel
+[Preview](https://youtu.be/RKOqDlTcEgc)
+NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII SYSTEM FILES ARE CORRUPTED" ERROR, STAY CALM. THIS IS COMPLETELY NORMAL. THIS HAPPENS WITH FAKESIGNED CHANNELS LIKE THIS ONE AND THIS CAN'T BE FIXED SADLY. THANK YOU FOR UNDERSTANDING!
++ Tested on Dolphin (emuNAND) and on an real Wii
++ Banner made by me (Based from the Original Video). I found the video from RC24 Discord server but idk. who is the creator because it was reposted so many times :(
++ Base Icon: The Homebrew Channel
