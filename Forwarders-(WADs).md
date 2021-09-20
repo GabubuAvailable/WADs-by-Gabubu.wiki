@@ -139,6 +139,7 @@ Step 5: Refresh your FTP client and you're good to go. :D
 -----------------------------------------------------------------------
 ## Nintendont
 [Preview](https://youtu.be/tNe6uAM5cQE)
+
 NOTE: IF YOU HAVE THE ORIGINAL NINTENDONT FORWARDER, UNINSTALL IT FIRST AND THEN INSTALL THIS WAD. JUST TO NOT GET AN ERROR!
 - Tested on Dolphin (emuNAND) and on an real Wii
 - Icon and Banner animation concept made by jornmann AKA [PantsYT](https://www.youtube.com/channel/UCGuDgXZJ__u-UA5nmm4pUfg).
@@ -154,7 +155,8 @@ ISSUES FOUND!:
 -----------------------------------------------------------------------
 ## The RickRoll Channel
 [Preview](https://youtu.be/RKOqDlTcEgc)
+
 NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII SYSTEM FILES ARE CORRUPTED" ERROR, STAY CALM. THIS IS COMPLETELY NORMAL. THIS HAPPENS WITH FAKESIGNED CHANNELS LIKE THIS ONE AND THIS CAN'T BE FIXED SADLY. THANK YOU FOR UNDERSTANDING!
-+ Tested on Dolphin (emuNAND) and on an real Wii
++ Tested on Dolphin (emuNAND), on an real Wii and on an vWii (Thanks to Tobias)
 + Banner made by me (Based from the Original Video). I found the video from RC24 Discord server but idk. who is the creator because it was reposted so many times :(
 + Base Icon: The Homebrew Channel
