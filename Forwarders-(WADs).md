@@ -67,7 +67,7 @@
 [Preview](https://www.youtube.com/watch?v=6PZ6T851e6o)
 
 + Layout and Animation for icon and banner are created by me.
-+ Tested on Dolphin (emuNAND) and on an real Wii
++ Tested on Dolphin (emuNAND), on an real Wii and on an vWii (Thanks to Igroman#9444)
 + This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
 + Thanks to [PantsYT](https://www.youtube.com/channel/UCGuDgXZJ__u-UA5nmm4pUfg) for choosing the BGM
 
