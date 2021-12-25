@@ -160,3 +160,12 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 + Tested on Dolphin (emuNAND), on an real Wii and on an vWii (Thanks to Tobias)
 + Banner made by me (Based from the Original Video). I found the video from RC24 Discord server but idk. who is the creator because it was reposted so many times :(
 + Base Icon: The Homebrew Channel
+
+-----------------------------------------------------------------------
+## 3D Pinball Space Cadet for Wii
+[Preview](https://youtu.be/3Wv3uQ9nAMc)
+- Animation and layout for icon and banner created by me
+- Tested on Dolphin (emuNAND) and on an real Wii
+
+**Paths to app:**
++ SD and USB:\apps\SpaceCadetPinball\boot.dol
