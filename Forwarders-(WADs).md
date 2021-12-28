@@ -169,3 +169,9 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 **Paths to app:**
 + SD and USB:\apps\SpaceCadetPinball\boot.dol
+
+-----------------------------------------------------------------------
+## BootMii Launcher
+[Preview](https://youtu.be/4CZ-AeMmQSk)
+- Animation and layout for icon and banner created by me
+- Tested on Dolphin (emuNAND) and on an real Wii
