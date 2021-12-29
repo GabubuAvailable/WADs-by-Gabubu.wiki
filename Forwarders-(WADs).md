@@ -175,3 +175,10 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 [Preview](https://youtu.be/4CZ-AeMmQSk)
 - Animation and layout for icon and banner created by me
 - Tested on Dolphin (emuNAND) and on an real Wii
+
+-----------------------------------------------------------------------
+## WiiSX
+[Preview](https://youtu.be/abYOLKt3IAQ)
+- Tested on Dolphin (emuNAND) and on an real Wii
+- Animation and layout for icon and banner recreated from the original WiiSX forwarder by CountZeroWad
+- This forwarder contains the .dol file. So, it doesn't need an SD card to open this app
