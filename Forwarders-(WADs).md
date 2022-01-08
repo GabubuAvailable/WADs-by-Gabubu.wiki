@@ -188,3 +188,10 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 [Preview](https://youtu.be/YDsycmivNzE)
 - Animation and layout for icon and banner created by me
 - Tested on Dolphin (emuNAND) and on an real Wii
+
+-----------------------------------------------------------------------
+## 240p Test Suite
+[Preview](https://youtu.be/Ci8HwEHIPVo)
+- Tested on Dolphin (emuNAND) and on an real Wii
+- Animation and layout for icon and banner created by me
+- This forwarder contains the .dol file. So, it doesn't need an SD card to open this app
