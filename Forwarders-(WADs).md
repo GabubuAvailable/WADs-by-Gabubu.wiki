@@ -195,3 +195,13 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 - Tested on Dolphin (emuNAND) and on an real Wii
 - Animation and layout for icon and banner created by me
 - This forwarder contains the .dol file. So, it doesn't need an SD card to open this app
+
+-----------------------------------------------------------------------
+## MPlayer CE
+[Preview](https://youtu.be/-5sWUKDc1xk)
+- Animation and layout for icon and banner created by me
+- Tested on Dolphin (emuNAND), on an real Wii and on an vWii (Thanks to Tobias)
+- Animation concept made by [jornmann](https://www.youtube.com/channel/UC67tDeBjSCbY80F5a6wJogg)
+
+**Paths to app:**
++ SD and USB:\apps\mplayer-ce\boot.dol
