@@ -205,3 +205,13 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 **Paths to app:**
 + SD and USB:\apps\mplayer-ce\boot.dol
+
+-----------------------------------------------------------------------
+## WiiFlow (Matrix Theme)
+[Preview](https://youtu.be/zqNwRUKyUsA)
+- Animation and layout for icon and banner created by me
+- Tested on Dolphin (emuNAND), on an real Wii and on an vWii (Thanks to Tobias)
+- Animation concept made by [[HC] Charlo](https://www.youtube.com/channel/UC0gEIBJ9MA3PShdHte77XqQ)
+
+**Paths to app:**
++ SD and USB:\apps\wiiflow\boot.dol
