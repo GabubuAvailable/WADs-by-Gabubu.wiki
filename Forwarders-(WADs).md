@@ -215,3 +215,13 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 **Paths to app:**
 + SD and USB:\apps\wiiflow\boot.dol
+
+-----------------------------------------------------------------------
+## Wii Donut
+[Preview](https://youtu.be/tGmLa-JnolA)
+- Animation and layout for icon and banner created by me
+- Tested on Dolphin (emuNAND) and on an real Wii
+- Animation concept made by [jornmann](https://www.youtube.com/channel/UC67tDeBjSCbY80F5a6wJogg)
+
+**Paths to app:**
++ SD and USB:\apps\WiiDonut\boot.dol
