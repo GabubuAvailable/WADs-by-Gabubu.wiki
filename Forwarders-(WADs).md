@@ -225,3 +225,12 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 **Paths to app:**
 + SD and USB:\apps\WiiDonut\boot.dol
+
+-----------------------------------------------------------------------
+## MyMenuifyMod
+[Preview](https://youtu.be/YWUP_uDSPpU)
+- Animation and layout for icon and banner created by me
+- Tested on Dolphin (emuNAND) and on an real Wii
+
+**Paths to app:**
++ SD and USB:\apps\MyMenuifyMod\boot.dol
