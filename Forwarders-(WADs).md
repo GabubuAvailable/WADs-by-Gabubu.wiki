@@ -8,7 +8,7 @@
 + SD:\apps\net_enabler\boot.dol
 -----------------------------------------------------------------------
 ## Open Shop Channel
-[Preview](https://youtu.be/3XqO_yGEEQw)
+[Preview](https://youtu.be/HX3tkSKHIWM)
 - **Base WAD**: Wii Shop Channel
 - Tested on Dolphin (emuNAND), on an real Wii and on vWii (Thanks to Tobias)
 
@@ -16,6 +16,7 @@
 + New icon for this forwarder (27.08.2021)
 + The icon it's improved (05.09.2021)
 + USB support added (05.09.2021)
++ New banner for this forwarder (01.05.2022)
 
 **Fixed problems:**
 1) The outlines on the "open" channels in the background (FIXED - 18.08.2021)
