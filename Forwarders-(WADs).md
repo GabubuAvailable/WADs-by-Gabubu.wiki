@@ -235,3 +235,11 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 **Paths to app:**
 + SD and USB:\apps\MyMenuifyMod\boot.dol
+
+-----------------------------------------------------------------------
+## Visual Controller Test
+[Preview](https://youtu.be/5PwtvoS19G8)
+- Animation and layout for icon and banner created by me
+- Thanks for nezbednik for his idea for the beginning at banner
+- Tested on Dolphin (emuNAND) and on an real Wii
+- This forwarder contains the .dol file. So, it doesen't need an SD card to open this app.
