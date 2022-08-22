@@ -250,3 +250,5 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 - Animation and layout for icon and banner created by me
 - Tested on Dolphin (emuNAND) and on an real Wii
 
+**Paths to app:**
++ SD and USB:\apps\Terri-Fried\boot.dol
