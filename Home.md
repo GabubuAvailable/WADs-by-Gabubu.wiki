@@ -1,6 +1,6 @@
 # Welcome! 
 
-My name is Andrei, I'm 18 and play MKWii. :)
+My name is Gabubu, I'm 18 and play MKWii. :)
 
 In this repository, I will upload forwarders for The Homebrew Channel apps made by me.
 
