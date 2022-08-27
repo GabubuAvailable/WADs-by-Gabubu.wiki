@@ -254,7 +254,7 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 + SD and USB:\apps\Terri-Fried\boot.dol
 
 -----------------------------------------------------------------------
-## Terri-Fried
+## Project WAVE
 [Preview](https://youtu.be/ShNLxtlprS0)
 - Tested on Dolphin (emuNAND) and on an real Wii
 - Animation and layout for banner created by me
