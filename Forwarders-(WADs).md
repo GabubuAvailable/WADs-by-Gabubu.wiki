@@ -252,3 +252,13 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 **Paths to app:**
 + SD and USB:\apps\Terri-Fried\boot.dol
+
+-----------------------------------------------------------------------
+## Terri-Fried
+[Preview](https://youtu.be/ShNLxtlprS0)
+- Tested on Dolphin (emuNAND) and on an real Wii
+- Animation and layout for banner created by me
+- Icon made by Binski and Kirbeast
+
+**Paths to app:**
++ SD:/apps/projwave/boot.elf
