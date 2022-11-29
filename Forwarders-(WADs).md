@@ -265,7 +265,7 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 -----------------------------------------------------------------------
 ## USB Loader GX
-[Preview](not yet)
+[Preview](https://youtu.be/3CpFe5ViLQE)
 - Tested on Dolphin (emuNAND) and on an real Wii
 - Animation and layout for banner created by me
 - The icon is based on original WAD but the background is _juuuuuuust a bit_ edited :)
