@@ -272,3 +272,13 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 **Paths to app:**
 + No need. That's the same DOL as original.
+
+-----------------------------------------------------------------------
+## Flapwii Bird
+[Preview](not yet)
+- Tested on Dolphin (emuNAND) and on an real Wii
+- Animation and layout for banner created by me
+- Flying Bird
+
+**Paths to app:**
++ SD:/apps/flapwii/boot.dol
