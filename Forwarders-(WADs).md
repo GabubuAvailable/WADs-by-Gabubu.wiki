@@ -275,7 +275,7 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 
 -----------------------------------------------------------------------
 ## Flapwii Bird
-[Preview](not yet)
+[Preview](https://youtu.be/sHCHiws6FfE)
 - Tested on Dolphin (emuNAND) and on an real Wii
 - Animation and layout for banner created by me
 - Flying Bird
